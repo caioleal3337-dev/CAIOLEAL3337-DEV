@@ -2,13 +2,13 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Hi%2C+I'm+Caio+%F0%9F%A4%9C%F0%9F%A4%9B;Frontend+Developer+from+Brazil+%F0%9F%87%A7%F0%9F%87%B7;Future+Full-Stack+Developer" alt="Hi, I'm Caio — Frontend Developer from Brazil — Future Full-Stack Developer" />
 </p>
 
-<h2 align="center">Sobre mim</h2>
+## About Me
 
-<p align="center">Frontend Developer | BRAZIL <br>
-Building modern, responsive, and user-friendly web experiences.<br>
-Learning every day and turning ideas into real-world projects.</p>
+- 🇧🇷 I'm a frontend developer from Brazil.
+- 🚀 My goal is to become a full-stack developer.
+- 📧 Contact me: [caioleal3337@gmail.com](mailto:caioleal3337@gmail.com)
 
-<h2 align="center">Tech Stack &amp; Tools</h2>
+## Tech Stack & Tools
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=html,css,js,git,github" alt="HTML, CSS, JavaScript, Git e GitHub" />
