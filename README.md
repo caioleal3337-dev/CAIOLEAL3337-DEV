@@ -4,7 +4,9 @@
 
 <h2 align="center">Sobre mim</h2>
 
-<p align="center">Sou desenvolvedor frontend do Brasil e estou construindo minha jornada rumo ao desenvolvimento full-stack.</p>
+<p align="center">Frontend Developer | BRAZIL <br>
+Building modern, responsive, and user-friendly web experiences.<br>
+Learning every day and turning ideas into real-world projects.</p>
 
 <h2 align="center">Tech Stack &amp; Tools</h2>
 
