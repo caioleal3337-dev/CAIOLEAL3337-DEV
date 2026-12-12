@@ -11,7 +11,6 @@
 -  I'm a frontend developer from Brazil - 🇧🇷 .
 -  I'm learning, building projects, and improving my skills with HTML, CSS, JavaScript, Git, GitHub, and n8n.
 -  My goal is to become a Full-Stack Developer.
--  Contact me: [caioleal3337@gmail.com](mailto:caioleal3337@gmail.com)
 
 ## Tech Stack & Tools
 
