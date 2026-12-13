@@ -8,9 +8,9 @@
 
 ## About Me
 
-- 🇧🇷 I'm a frontend developer from Brazil.
-- 🌱 I'm learning, building projects, and improving my skills with HTML, CSS, JavaScript, Git, GitHub, and n8n.
-- 🚀 My goal is to become a Full-Stack Developer.
+-  I'm a frontend developer from Brazil.
+-  I'm learning, building projects, and improving my skills with HTML, CSS, JavaScript, Git, GitHub, and n8n.
+-  My goal is to become a Full-Stack Developer.
 
 ## Contact Me
 
